@@ -1,0 +1,6 @@
+{
+  "name": "Bushtech Dev",
+  "description": "Bushtech Dev : HTML, Web to APK Converter — offline HTML code and website to Android APK maker by kunashebushu-org",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

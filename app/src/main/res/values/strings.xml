@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Bushtech Dev</string>
+    <string name="app_subtitle">HTML, Web to APK Converter</string>
+    <string name="developer_attribution">by kunashebushu-org · Bushtech Dev</string>
+    <string name="tab_forge">Forge</string>
+    <string name="tab_projects">Projects</string>
+    <string name="tab_templates">Templates</string>
+    <string name="tab_studio">Studio</string>
+    <string name="mode_html_code">HTML Code</string>
+    <string name="mode_website_url">Website URL</string>
+    <string name="action_live_preview">Live Preview</string>
+    <string name="action_build_apk">Build APK</string>
+    <string name="action_export_apk">Save APK</string>
+    <string name="action_share_apk">Share APK</string>
+    <string name="action_export_source">Export Source ZIP</string>
+    <string name="action_pin_shortcut">Pin Web App</string>
+</resources>
